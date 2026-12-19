@@ -24,6 +24,5 @@ I work on two Arch-based laptops (Apollo: Omarchy, Neo: Arch + SwayFX), synced t
 ## Structure
 One page only: index.html (one calm column: typed "hey there", About, current project; links to X and GitHub only). No sub-pages. css/style.css, js/main.js (only if needed), assets/img/, inbox/ (raw files I drop in, gitignored), scripts/, docs/.
 
-## Syncing between machines (see docs/SYNC.md)
-- A SessionStart hook pulls from GitHub. If it prints a SYNC warning, deal with that before editing anything.
-- End every session with `bash scripts/sync.sh save "message"` so nothing is left on one laptop.
+## Syncing (see docs/SYNC.md)
+- Everything runs on neo via T3 Code now. `bash scripts/sync.sh save "message"` is still available if syncing manually across machines.
